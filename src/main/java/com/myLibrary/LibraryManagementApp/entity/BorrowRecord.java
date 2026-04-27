@@ -18,6 +18,9 @@ public class BorrowRecord {
         this.member = member;
     }
 
+    public BorrowRecord() {
+    }
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;

@@ -5,11 +5,12 @@ import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 
 public class BookRequestDTO {
-    public BookRequestDTO(String title, String author, Long isbn, int quantity) {
+    public BookRequestDTO(String title, String author, Long isbn, int quantity, String genre) {
         this.title = title;
         this.author = author;
         this.isbn = isbn;
         this.quantity = quantity;
+        this.genre = genre;
     }
 
     public BookRequestDTO() {
@@ -26,6 +27,8 @@ public class BookRequestDTO {
     @NotNull(message = "quantity is required")
     private int quantity;
 
+    @NotBlank(message = "genre is required")
+    private String genre;
 
     public String getTitle() {
         return title;
@@ -57,5 +60,13 @@ public class BookRequestDTO {
 
     public void setQuantity(int quantity) {
         this.quantity = quantity;
+    }
+
+    public String getGenre() {
+        return genre;
+    }
+
+    public void setGenre(String genre) {
+        this.genre = genre;
     }
 }

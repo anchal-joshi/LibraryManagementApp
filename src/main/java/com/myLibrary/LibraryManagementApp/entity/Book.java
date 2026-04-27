@@ -7,6 +7,8 @@ import java.util.List;
 @Entity
 @Table(name="books")
 public class Book {
+    public Book() {
+    }
 
     public Book(Long id, String title, String author, Long isbn, String genre, int quantity, List<BorrowRecord> borrowRecord) {
         this.id = id;

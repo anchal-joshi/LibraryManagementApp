@@ -2,10 +2,12 @@ package com.myLibrary.LibraryManagementApp.dto;
 
 public class BookRespondDTO {
 
-    public BookRespondDTO(Long id, String title, String author, Long isbn, int quantity) {
+
+    public BookRespondDTO(Long id, String title, String author, String genre, Long isbn, int quantity) {
         this.id = id;
         this.title = title;
         this.author = author;
+        this.genre = genre;
         this.isbn = isbn;
         this.quantity = quantity;
     }
@@ -16,6 +18,7 @@ public class BookRespondDTO {
     private Long id;
     private String title;
     private String author;
+    private String genre;
     private Long isbn;
     private int quantity;
 
@@ -53,6 +56,14 @@ public class BookRespondDTO {
 
     public int getQuantity() {
         return quantity;
+    }
+
+    public String getGenre() {
+        return genre;
+    }
+
+    public void setGenre(String genre) {
+        this.genre = genre;
     }
 
     public void setQuantity(int quantity) {

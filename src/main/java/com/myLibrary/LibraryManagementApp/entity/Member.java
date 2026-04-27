@@ -7,6 +7,10 @@ import java.util.List;
 @Entity
 @Table(name = "members")
 public class Member {
+
+    public Member() {
+    }
+
     public Member(Long id, String name, String email, Long phone, List<BorrowRecord> borrowRecord) {
         this.id = id;
         this.name = name;
