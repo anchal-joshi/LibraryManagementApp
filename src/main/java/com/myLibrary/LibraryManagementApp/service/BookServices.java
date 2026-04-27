@@ -60,6 +60,7 @@ public class BookServices {
         book.setAuthor(dto.getAuthor());
         book.setIsbn(dto.getIsbn());
         book.setQuantity(dto.getQuantity());
+        book.setGenre(dto.getGenre());
 
         Book saved = bookRepository.save(book);
         return toRespondDTO(saved);

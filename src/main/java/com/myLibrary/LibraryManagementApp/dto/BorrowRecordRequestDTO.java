@@ -9,10 +9,8 @@ import java.time.LocalDate;
 
 public class BorrowRecordRequestDTO {
 
-    public BorrowRecordRequestDTO(LocalDate borrowDate, LocalDate returnDate, String status, Long bookId, Long memberId) {
-        this.borrowDate = borrowDate;
+    public BorrowRecordRequestDTO(LocalDate returnDate, Long bookId, Long memberId) {
         this.returnDate = returnDate;
-        this.status = status;
         this.bookId = bookId;
         this.memberId = memberId;
     }
@@ -20,27 +18,18 @@ public class BorrowRecordRequestDTO {
     public BorrowRecordRequestDTO() {
     }
 
-    @NotNull(message = "Borrow Date is required")
-    private LocalDate borrowDate;
+
 
         @NotNull(message = "Return Date is required")
         private LocalDate returnDate;
 
-        @NotBlank(message = "Status is required")
-        private String status;
+
 
         private Long bookId;
 
         private Long memberId;
 
 
-    public LocalDate getBorrowDate() {
-        return borrowDate;
-    }
-
-    public void setBorrowDate(LocalDate borrowDate) {
-        this.borrowDate = borrowDate;
-    }
 
     public LocalDate getReturnDate() {
         return returnDate;
@@ -48,14 +37,6 @@ public class BorrowRecordRequestDTO {
 
     public void setReturnDate(LocalDate returnDate) {
         this.returnDate = returnDate;
-    }
-
-    public String getStatus() {
-        return status;
-    }
-
-    public void setStatus(String status) {
-        this.status = status;
     }
 
     public Long getBookId() {
